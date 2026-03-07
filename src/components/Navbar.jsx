@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import useScrollPosition from '../hooks/useScrollPosition'
-import { NAV_LINKS, INSTAGRAM_URL } from '../data/content'
+import { NAV_LINKS } from '../data/content'
 import Button from './ui/Button'
 
 export default function Navbar() {
@@ -44,7 +44,7 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <Button>BOOK A FREE CONSULT</Button>
+          <Button href="#apply">BOOK A FREE CONSULT</Button>
         </div>
 
         {/* Mobile Hamburger */}
@@ -73,7 +73,7 @@ export default function Navbar() {
           </a>
         ))}
         <div className="mt-4">
-          <Button>BOOK A FREE CONSULT</Button>
+          <Button href="#apply" onClick={() => setMenuOpen(false)}>BOOK A FREE CONSULT</Button>
         </div>
       </div>
     </nav>

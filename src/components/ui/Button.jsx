@@ -1,8 +1,6 @@
-import { INSTAGRAM_URL } from '../../data/content'
-
 export default function Button({ children, variant = 'primary', href, onClick }) {
-  const isExternal = !href || href.startsWith('http')
-  const target = href || INSTAGRAM_URL
+  const isExternal = href && href.startsWith('http')
+  const target = href || '#apply'
 
   const base = 'relative overflow-hidden group inline-flex items-center justify-center px-8 py-4 font-heading text-lg tracking-widest transition-transform duration-300 hover:scale-[1.02] uppercase'
 
@@ -30,10 +28,10 @@ export default function Button({ children, variant = 'primary', href, onClick })
 
   return (
     <a
-      href={href}
+      href={target}
       onClick={(e) => {
         e.preventDefault()
-        const el = document.querySelector(href)
+        const el = document.querySelector(target)
         if (el) el.scrollIntoView({ behavior: 'smooth' })
         if (onClick) onClick()
       }}

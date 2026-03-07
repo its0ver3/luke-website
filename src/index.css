@@ -5,8 +5,8 @@
 :root {
   --color-primary: #0A0A0A;
   --color-secondary: #111111;
-  --color-accent: #C45A2D;
-  --color-accent-hover: #D4683B;
+  --color-accent: #7B0000;
+  --color-accent-hover: #8B0000;
   --color-text-primary: #F5F5F5;
   --color-text-secondary: #A0A0A0;
   --color-text-muted: #666666;
@@ -69,11 +69,7 @@ body::before {
   background: var(--color-text-secondary);
 }
 
-/* Selection */
-::selection {
-  background-color: var(--color-accent);
-  color: var(--color-text-primary);
-}
+/* Selection — use browser default */
 
 /* Scroll Reveal */
 .reveal-up {
@@ -98,6 +94,8 @@ body::before {
 .revealed .reveal-up:nth-child(2) { transition-delay: 0.15s; }
 .revealed .reveal-up:nth-child(3) { transition-delay: 0.3s; }
 .revealed .reveal-up:nth-child(4) { transition-delay: 0.45s; }
+.revealed .reveal-up:nth-child(5) { transition-delay: 0.6s; }
+.revealed .reveal-up:nth-child(6) { transition-delay: 0.75s; }
 
 /* Custom Animations */
 @keyframes pulse-slow {
