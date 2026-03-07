@@ -24,7 +24,7 @@ export default function Hero() {
       <div
         className="absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse at 50% 40%, rgba(241,45,48,0.25) 0%, #0A0A0A 70%)',
+          background: 'radial-gradient(ellipse at 50% 40%, rgba(241,30,33,0.25) 0%, #0A0A0A 70%)',
         }}
       />
 

@@ -16,34 +16,34 @@ export const HERO = {
 export const ABOUT_LUKE = {
   title: 'MEET YOUR COACH',
   paragraphs: [
-    "I'm Luke — originally from England, where I grew up playing football and staying active without ever really thinking about it. When I moved to Vancouver, everything changed. I discovered a real passion for training, not just going through the motions but understanding how the body works, how to build strength properly, and how to help others do the same.",
-    "That passion turned into a career. I made the switch to full-time coaching because I genuinely believe everyone deserves a coach who cares about their progress as much as they do. My family back home have been behind me every step of the way, and that support drives me to give every client the same energy — honest guidance, real accountability, and a plan that actually works for your life.",
+    "I'm Luke - originally from England, where I grew up playing football and staying active without ever really thinking about it. When I moved to Vancouver, everything changed. I discovered a real passion for training, not just going through the motions but understanding how the body works, how to build strength properly, and how to help others do the same.",
+    "That passion turned into a career. I made the switch to full-time coaching because I genuinely believe everyone deserves a coach who cares about their progress as much as they do. My family back home have been behind me every step of the way, and that support drives me to give every client the same energy - honest guidance, real accountability, and a plan that actually works for your life.",
   ],
 }
 
 export const FEATURE_ROWS = [
   {
     headline: 'TRAINING BUILT FOR YOUR LIFE',
-    description: 'No cookie-cutter templates. Every program is built from scratch around your schedule, your equipment, and your goals. Whether you train at a commercial gym or your garage — your plan works for you.',
-    image: 'https://placehold.co/800x600/1a1a1a/F12D30?text=Custom+Training',
+    description: 'No cookie-cutter templates. Every program is built from scratch around your schedule, your equipment, and your goals. Whether you train at a commercial gym or your garage - your plan works for you.',
+    image: 'https://placehold.co/800x600/1a1a1a/F11E21?text=Custom+Training',
     imagePosition: 'right',
   },
   {
     headline: 'NUTRITION THAT MAKES SENSE',
     description: 'Forget restrictive diets and meal plans you\'ll quit in a week. You\'ll get flexible macro targets, practical guidance, and a coach who understands that life happens. Sustainable beats perfect every time.',
-    image: 'https://placehold.co/800x600/1a1a1a/F12D30?text=Flexible+Nutrition',
+    image: 'https://placehold.co/800x600/1a1a1a/F11E21?text=Flexible+Nutrition',
     imagePosition: 'left',
   },
   {
     headline: 'ACCOUNTABILITY THAT DRIVES RESULTS',
-    description: 'Weekly check-ins, video form reviews, and a coach who actually responds. You\'re never guessing if you\'re on track — because I\'m watching, adjusting, and pushing you forward every step of the way.',
-    image: 'https://placehold.co/800x600/1a1a1a/F12D30?text=Accountability',
+    description: 'Weekly check-ins, video form reviews, and a coach who actually responds. You\'re never guessing if you\'re on track - because I\'m watching, adjusting, and pushing you forward every step of the way.',
+    image: 'https://placehold.co/800x600/1a1a1a/F11E21?text=Accountability',
     imagePosition: 'right',
   },
   {
     headline: 'BUILT TO LAST, NOT JUST TO LOSE',
-    description: 'The goal isn\'t a 12-week transformation you can\'t maintain. It\'s building habits, strength, and confidence that stick for life. My clients don\'t just hit their goals — they keep going.',
-    image: 'https://placehold.co/800x600/1a1a1a/F12D30?text=Lasting+Results',
+    description: 'The goal isn\'t a 12-week transformation you can\'t maintain. It\'s building habits, strength, and confidence that stick for life. My clients don\'t just hit their goals - they keep going.',
+    image: 'https://placehold.co/800x600/1a1a1a/F11E21?text=Lasting+Results',
     imagePosition: 'left',
   },
 ]

@@ -24,7 +24,7 @@ export default function ApplicationForm() {
         setSubmitted(true)
       }
     } catch {
-      // Silently handle — user can retry
+      // Silently handle - user can retry
     } finally {
       setSubmitting(false)
     }
