@@ -5,8 +5,8 @@
 :root {
   --color-primary: #0A0A0A;
   --color-secondary: #111111;
-  --color-accent: #F12D30;
-  --color-accent-hover: #F45050;
+  --color-accent: #F11E21;
+  --color-accent-hover: #F34A4C;
   --color-text-primary: #F5F5F5;
   --color-text-secondary: #A0A0A0;
   --color-text-muted: #666666;
@@ -69,7 +69,7 @@ body::before {
   background: var(--color-text-secondary);
 }
 
-/* Selection — use browser default */
+/* Selection - use browser default */
 
 /* Scroll Reveal */
 .reveal-up {

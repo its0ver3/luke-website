@@ -12,7 +12,7 @@ export default function Results() {
       <div className="max-w-container mx-auto px-6 lg:px-12">
         <SectionTitle
           title="REAL RESULTS"
-          subtitle="Don't take my word for it — hear from the people who've done the work."
+          subtitle="Don't take my word for it - hear from the people who've done the work."
         />
 
         {/* Testimonials */}
