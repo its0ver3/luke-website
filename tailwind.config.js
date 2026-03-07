@@ -9,9 +9,9 @@ export default {
       colors: {
         primary: '#0A0A0A',
         secondary: '#111111',
-        accent: '#C45A2D',
-        'accent-hover': '#D4683B',
-        'accent-soft': '#C45A2D33',
+        accent: '#7B0000',
+        'accent-hover': '#8B0000',
+        'accent-soft': '#7B000033',
         'text-primary': '#F5F5F5',
         'text-secondary': '#A0A0A0',
         'text-muted': '#666666',

@@ -57,7 +57,7 @@ export default function Philosophy() {
       <div
         ref={bgRef}
         className="absolute inset-0 bg-cover bg-center opacity-10"
-        style={{ backgroundImage: 'url(/luke-fitness-website/images/texture.jpg)' }}
+        style={{ backgroundImage: 'url(/luke-website/images/texture.jpg)' }}
       />
 
       <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">

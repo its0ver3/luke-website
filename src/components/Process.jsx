@@ -8,11 +8,11 @@ import useReveal from '../hooks/useReveal'
 function CalendarIcon() {
   return (
     <svg viewBox="0 0 64 64" className="w-16 h-16 animate-pulse-slow">
-      <rect x="8" y="14" width="48" height="42" rx="6" fill="none" stroke="#C45A2D" strokeWidth="2.5" />
-      <line x1="8" y1="28" x2="56" y2="28" stroke="#C45A2D" strokeWidth="2.5" />
-      <line x1="20" y1="8" x2="20" y2="20" stroke="#C45A2D" strokeWidth="2.5" strokeLinecap="round" />
-      <line x1="44" y1="8" x2="44" y2="20" stroke="#C45A2D" strokeWidth="2.5" strokeLinecap="round" />
-      <circle cx="32" cy="42" r="5" fill="#C45A2D" opacity="0.6" />
+      <rect x="8" y="14" width="48" height="42" rx="6" fill="none" stroke="#7B0000" strokeWidth="2.5" />
+      <line x1="8" y1="28" x2="56" y2="28" stroke="#7B0000" strokeWidth="2.5" />
+      <line x1="20" y1="8" x2="20" y2="20" stroke="#7B0000" strokeWidth="2.5" strokeLinecap="round" />
+      <line x1="44" y1="8" x2="44" y2="20" stroke="#7B0000" strokeWidth="2.5" strokeLinecap="round" />
+      <circle cx="32" cy="42" r="5" fill="#7B0000" opacity="0.6" />
     </svg>
   )
 }
@@ -37,11 +37,11 @@ function ClipboardIcon() {
 
   return (
     <svg viewBox="0 0 64 64" className="w-16 h-16">
-      <rect x="12" y="8" width="40" height="48" rx="4" fill="none" stroke="#C45A2D" strokeWidth="2.5" />
-      <rect x="22" y="4" width="20" height="10" rx="3" fill="none" stroke="#C45A2D" strokeWidth="2.5" />
-      <path ref={pathRef} d="M22 28 L28 34 L42 22" fill="none" stroke="#C45A2D" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <line x1="22" y1="42" x2="42" y2="42" stroke="#C45A2D" strokeWidth="2" opacity="0.4" />
-      <line x1="22" y1="48" x2="36" y2="48" stroke="#C45A2D" strokeWidth="2" opacity="0.4" />
+      <rect x="12" y="8" width="40" height="48" rx="4" fill="none" stroke="#7B0000" strokeWidth="2.5" />
+      <rect x="22" y="4" width="20" height="10" rx="3" fill="none" stroke="#7B0000" strokeWidth="2.5" />
+      <path ref={pathRef} d="M22 28 L28 34 L42 22" fill="none" stroke="#7B0000" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <line x1="22" y1="42" x2="42" y2="42" stroke="#7B0000" strokeWidth="2" opacity="0.4" />
+      <line x1="22" y1="48" x2="36" y2="48" stroke="#7B0000" strokeWidth="2" opacity="0.4" />
     </svg>
   )
 }
@@ -52,7 +52,7 @@ function HeartbeatIcon() {
       <polyline
         points="4,32 16,32 22,18 28,46 34,24 40,38 46,32 60,32"
         fill="none"
-        stroke="#C45A2D"
+        stroke="#7B0000"
         strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
